@@ -1,6 +1,6 @@
 Welkom op de Windows Deployment Tool Wiki! Hier vindt je alle details over de mogelijkheden en instellingen van de Windows Deployment Tool. 
 
-### Functies Windows Deployment Tool
+### Hoofdfuncties
 * [Veiligheid]()
 * [Windows Firewall]()
 * [Computernaam aanpassen]()
