@@ -4,7 +4,7 @@
 * [[Veiligheid|Veiligheid]]
 * [[Windows Firewall|Windows Firewall]]
 * [[Computernaam aanpassen|Computernaam aanpassen]]
-* [[Remote Desktop activeren|Remote Desktop activeren]]
+* [[Windows instellingen|Windows instellingen]]
 * [[Energieplan aanpassen|Energieplan aanpassen]]
 
 ### Modules
