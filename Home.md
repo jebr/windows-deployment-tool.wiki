@@ -1,5 +1,19 @@
-Welkom op de Windows Deployment Tool Wiki! Hier vindt je alle details over de mogelijkheden en instellingen van de Windows Deployment Tool. Wanneer er onderdelen onduidelijk zijn maak dan een [issue](https://github.com/jebr/windows-deployment-tool/issues) aan met een duidelijke omschrijving van het probleem en voeg het logbestand toe.
+Welkom op de Windows Deployment Tool Wiki! Hier vindt je alle details over de mogelijkheden en instellingen van de Windows Deployment Tool. 
 
-Voor het aanvragen van nieuwe toepassingen kan ook een [issue](https://github.com/jebr/windows-deployment-tool/issues) worden aangemaakt.
+### Functies Windows Deployment Tool
+* [Veiligheid]()
+* [Windows Firewall]()
+* [Computernaam aanpassen]()
+* [Remote Desktop activeren]()
+* [Energiebeheer aanpassen]()
+*
+### Modules
+* [Lokale Windows gebruikers toevoegen]()
+* [Systeeminformatie opvragen]()
+* [Lokale gebruikers opvragen]()
+* [Controleren van functies Windows Deployment Tool]()
+* [Maken van een deployment rapportage]()
 
+Bedankt voor het gebruik van de Windows Deployment Tool, en blijf op de hoogte van alle nieuwe mogelijkheden in toekomstige updates.
+Eventuele bugs, verbeteringen en suggesties voor Windows Deployment Tool kun je plaatsen in de [Isseu Tracker](https://github.com/jebr/windows-deployment-tool/issues). Bij bugs graag de WDT log toevoegen bij de melding.
 
