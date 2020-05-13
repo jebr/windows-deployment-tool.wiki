@@ -1,13 +1,13 @@
 Welkom op de Windows Deployment Tool Wiki! Hier vindt je alle details over de mogelijkheden en instellingen van de Windows Deployment Tool. 
 
-### Hoofdfuncties
+## Hoofdfuncties
 * [Veiligheid](https://github.com/jebr/windows-deployment-tool/wiki/Veiligheid)
 * [Windows Firewall]()
 * [Computernaam aanpassen]()
 * [Remote Desktop activeren]()
 * [Energieplan aanpassen]()
 
-### Modules
+## Modules
 * [Lokale Windows gebruikers toevoegen]()
 * [Systeeminformatie opvragen]()
 * [Lokale gebruikers opvragen]()
