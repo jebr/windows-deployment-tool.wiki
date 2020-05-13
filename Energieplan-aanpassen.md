@@ -4,3 +4,7 @@ Instelling | Altijd aan | Automatisch vergrendelen | Standaard energieplan
 -----------|------------|--------------------------|----------------------
 Beeldscherm uitschakelen na 45 min|➖ |✔️ |✔️ 
 De computer in slaapstand zetten|➖ |➖ |➖
+
+___
+
+**Technische beschrijving energieplan**<br>
