@@ -1,11 +1,11 @@
-[Home](https://github.com/jebr/windows-deployment-tool/wiki)
+### [[Home|Home]]
 ---
 ### Hoofdfuncties
-* [Veiligheid](https://github.com/jebr/windows-deployment-tool/wiki/Veiligheid)
-* [Windows Firewall]()
-* [Computernaam aanpassen]()
-* [Remote Desktop activeren]()
-* [Energieplan aanpassen]()
+&nbsp; &nbsp; [Veiligheid](https://github.com/jebr/windows-deployment-tool/wiki/Veiligheid)
+&nbsp; &nbsp; [Windows Firewall]()
+&nbsp; &nbsp; [Computernaam aanpassen]()
+&nbsp; &nbsp; [Remote Desktop activeren]()
+&nbsp; &nbsp; [Energieplan aanpassen]()
 
 
 ---
