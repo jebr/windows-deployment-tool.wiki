@@ -8,10 +8,10 @@
 &nbsp; [Energieplan aanpassen]()<br>
 
 ### Modules
-&nbsp; [Lokale Windows gebruikers toevoegen]()<br>
-&nbsp; [Systeeminformatie opvragen]()<br>
-&nbsp; [Lokale gebruikers opvragen]()<br>
-&nbsp; [Controleren van functies Windows Deployment Tool]()<br>
-&nbsp; [Maken van een deployment rapportage]()<br>
+* [Lokale Windows gebruikers toevoegen]()<br>
+* [Systeeminformatie opvragen]()<br>
+* [Lokale gebruikers opvragen]()<br>
+* [Controleren van functies Windows Deployment Tool]()<br>
+* [Maken van een deployment rapportage]()<br>
 
 ### [Download](https://github.com/jebr/windows-deployment-tool/releases)
