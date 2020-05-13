@@ -14,4 +14,4 @@
 * [Controleren van functies Windows Deployment Tool]()<br>
 * [Maken van een deployment rapportage]()<br>
 
-### 👉 [Download](https://github.com/jebr/windows-deployment-tool/releases)
+### 👉 [Download](https://github.com/jebr/windows-deployment-tool/releases) 👈 
