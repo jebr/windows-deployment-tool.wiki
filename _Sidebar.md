@@ -1,4 +1,4 @@
-### [[Home|Home]]
+### 🏠 [[Home|Home]]
 
 ### Hoofdfuncties
 * [[Veiligheid|Veiligheid]]<br>
