@@ -15,5 +15,5 @@ Welkom op de Windows Deployment Tool Wiki! Hier vindt je alle details over de mo
 * [Maken van een deployment rapportage]()
 
 Bedankt voor het gebruik van de Windows Deployment Tool, en blijf op de hoogte van alle nieuwe mogelijkheden in toekomstige updates.
-Eventuele bugs, verbeteringen en suggesties voor Windows Deployment Tool kun je plaatsen in de [Isseu Tracker](https://github.com/jebr/windows-deployment-tool/issues). Bij bugs graag de WDT log toevoegen bij de melding.
+Eventuele bugs, verbeteringen en suggesties voor Windows Deployment Tool kun je plaatsen in de [Issue Tracker](https://github.com/jebr/windows-deployment-tool/issues). Bij bugs graag de WDT log toevoegen bij de melding.
 
