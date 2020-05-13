@@ -14,5 +14,6 @@ Voor het toepassen van de computernaam is het noodzakelijk dat de Pc herstart wo
 ___
 
 **Technische beschrijving aanpassen computernaam**<br>
+Windows Deployment Tool controleert de ingevoerde computernaam op bovenstaande voorwaarden, als hier niet aan wordt voldaan zal er een melding worden weergegeven.<br>
 Voor het wijzigen van de computernaam wordt onderstaande syntax gebruikt:<br>
 ``Rename-Computer -NewName {nieuwe computernaam}``
