@@ -1,1 +1,0 @@
-Activeren van Remote Desktop
