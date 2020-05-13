@@ -18,4 +18,5 @@ Bedankt voor het gebruik van de Windows Deployment Tool, en blijf op de hoogte v
 Eventuele bugs, verbeteringen en suggesties voor Windows Deployment Tool kun je plaatsen in de [Issue Tracker](https://github.com/jebr/windows-deployment-tool/issues). Bij bugs graag de WDT log toevoegen aan de melding.
 
 ## Laatste info
-![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/jebr/windows-deployment-tool?label=Release)
+![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/jebr/windows-deployment-tool?label=Release)<br>
+![GitHub Release Date](https://img.shields.io/github/release-date/jebr/windows-deployment-tool?color=orange&label=Release%20date)<br>
