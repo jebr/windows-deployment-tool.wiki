@@ -8,7 +8,7 @@ Deze functie zorgt ervoor dat er een uitzondering in de firewall wordt gemaakt z
 
 ___ 
 
-### Technische beschrijving firewall instellingen
+**Technische beschrijving firewall instellingen**
 Firewall instellingen zijn taalafhankelijk. Dit betekend dat de Windows Deployment Tool zal proberen om de instellingen uit te voeren in het Nederlands. Wanneer dit niet lukt zal de Engelse taal gebruikt worden, wat werkt in de meeste gevallen ook als de taal anders is ingesteld dan Engels.
 
 **ICMP**<br>
