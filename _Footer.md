@@ -1,0 +1,1 @@
+![WDT logo](https://github.com/jebr/windows-deployment-tool/blob/master/src/icons/wdt-logo.png)
