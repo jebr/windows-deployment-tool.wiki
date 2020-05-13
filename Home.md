@@ -5,7 +5,7 @@ Welkom op de Windows Deployment Tool Wiki! Hier vindt je alle details over de mo
 * [Windows Firewall]()
 * [Computernaam aanpassen]()
 * [Remote Desktop activeren]()
-* [Energiebeheer aanpassen]()
+* [Energieplan aanpassen]()
 
 ### Modules
 * [Lokale Windows gebruikers toevoegen]()
