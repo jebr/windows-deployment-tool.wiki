@@ -3,7 +3,7 @@
 ### Hoofdfuncties
 * [[Veiligheid|Veiligheid]]<br>
 * [[Windows Firewall|Windows Firewall]]<br>
-* [Computernaam aanpassen]()<br>
+* [[Computernaam aanpassen|Computernaam aanpassen]]<br>
 * [Remote Desktop activeren]()<br>
 * [Energieplan aanpassen]()<br>
 
