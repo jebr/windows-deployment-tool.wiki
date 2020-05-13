@@ -6,7 +6,7 @@ Deze functie zorgt ervoor dat er een uitzondering in de firewall wordt gemaakt z
 ### Discovery
 Deze functie zorgt ervoor dat er een uitzondering in de firewall wordt gemaakt zodat de Pc gevonden kan worden in het netwerk. Bij elke nieuwe netwerkverbinding zal Windows vragen of de Pc zichtbaar moet zijn in het netwerk. Wanneer er op **nee** wordt geklikt zal de Pc niet zichtbaar zijn en is het vaak niet mogelijk om een verbinding, met een applicatie op de Pc op te bouwen. Het kan dus zijn dat deze functie op een later moment nog een keer uitgevoerd moet worden.
 
-> 
+``
 ### Technische beschrijving firewall instellingen
 Firewall instellingen zijn taalafhankelijk. Dit betekend dat de Windows Deployment Tool zal proberen om de instellingen uit te voeren in het Nederlands. Wanneer dit niet lukt zal de Engelse taal gebruikt worden, wat werkt in de meeste gevallen ook als de taal anders is ingesteld dan Engels.
 
