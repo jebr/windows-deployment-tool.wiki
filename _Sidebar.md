@@ -8,7 +8,7 @@
 &nbsp; &nbsp; [Energieplan aanpassen]()<br>
 
 ### Modules
-&nbsp; &nbsp; [Lokale Windows gebruikers toevoegen]()<br>
+&nbsp; [Lokale Windows gebruikers toevoegen]()<br>
 &nbsp; &nbsp; [Systeeminformatie opvragen]()<br>
 &nbsp; &nbsp; [Lokale gebruikers opvragen]()<br>
 &nbsp; &nbsp; [Controleren van functies Windows Deployment Tool]()<br>
