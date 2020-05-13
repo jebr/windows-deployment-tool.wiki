@@ -1,11 +1,11 @@
 ### [[Home|Home]]
 
 ### Hoofdfuncties
-&nbsp; [[Veiligheid|Veiligheid]]<br>
-&nbsp; [Windows Firewall]()<br>
-&nbsp; [Computernaam aanpassen]()<br>
-&nbsp; [Remote Desktop activeren]()<br>
-&nbsp; [Energieplan aanpassen]()<br>
+* [[Veiligheid|Veiligheid]]<br>
+* [Windows Firewall]()<br>
+* [Computernaam aanpassen]()<br>
+* [Remote Desktop activeren]()<br>
+* [Energieplan aanpassen]()<br>
 
 ### Modules
 * [Lokale Windows gebruikers toevoegen]()<br>
