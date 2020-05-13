@@ -17,5 +17,5 @@ Welkom op de Windows Deployment Tool Wiki! Hier vindt je alle details over de mo
 Bedankt voor het gebruik van de Windows Deployment Tool, en blijf op de hoogte van alle nieuwe mogelijkheden in toekomstige updates.
 Eventuele bugs, verbeteringen en suggesties voor Windows Deployment Tool kun je plaatsen in de [Issue Tracker](https://github.com/jebr/windows-deployment-tool/issues). Bij bugs graag de WDT log toevoegen aan de melding.
 
-Huidige versie
+## Laatste info
 ![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/jebr/windows-deployment-tool?label=Release)
