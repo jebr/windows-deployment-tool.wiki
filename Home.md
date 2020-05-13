@@ -20,3 +20,4 @@ Eventuele bugs, verbeteringen en suggesties voor Windows Deployment Tool kun je 
 ## Laatste info
 ![GitHub release (latest SemVer)](https://img.shields.io/github/v/release/jebr/windows-deployment-tool?label=Release)<br>
 ![GitHub Release Date](https://img.shields.io/github/release-date/jebr/windows-deployment-tool?color=orange&label=Release%20date)<br>
+![GitHub All Releases](https://img.shields.io/github/downloads/jebr/windows-deployment-tool/total?color=green&label=Downloads)<br>
