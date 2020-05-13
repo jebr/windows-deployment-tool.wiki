@@ -3,7 +3,7 @@ Welkom op de Windows Deployment Tool Wiki! Hier vindt je alle details over de mo
 ## Hoofdfuncties
 * [[Veiligheid|Veiligheid]]
 * [[Windows Firewall|Windows Firewall]]
-* [Computernaam aanpassen]()
+* [[Computernaam aanpassen|Computernaam aanpassen]]
 * [Remote Desktop activeren]()
 * [Energieplan aanpassen]()
 
