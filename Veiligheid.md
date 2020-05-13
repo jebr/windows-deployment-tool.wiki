@@ -8,6 +8,8 @@ Na het toepassen van de security policy zal de lokale policy geüpdatet worden. 
 ## USB-opslagapparaat Activeren / Deactiveren
 Bij het uitvoeren van de functie **USB-opslagapparaat deactiveren** zal het niet meer mogelijk zijn om USB-sticks of andere, via USB verbonden opslagmedia te gebruiken op de Pc. Het blijft nog wel mogelijk om een toestenbord, muis en andere USB-apparaten aan te sluiten. Wanneer de functie **USB-opslagapparaat activeren** wordt uitgevoerd kunnen USB-opslagmedia weer gebruikt worden.
 
+___
+
 **Technische beschrijving USB-opslagapparaat**<br>
 Voor het blokkeren van USB-opslagmedia wordt de register waarde `HKEY_LOCAL_MACHINE\\SYSTEM\\CurrentControlSet\\Services\\USBSTOR\\Start` op `4` gezet.
 
