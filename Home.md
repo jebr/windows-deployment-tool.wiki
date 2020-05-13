@@ -4,7 +4,6 @@ Welkom op de Windows Deployment Tool Wiki! Hier vindt je alle details over de mo
 * [[Veiligheid|Veiligheid]]
 * [[Windows Firewall|Windows Firewall]]
 * [[Computernaam aanpassen|Computernaam aanpassen]]
-* [[Remote Desktop activeren|Remote Desktop activeren]]
 * [[Windows instellingen|Windows Instellingen]]
 * [[Energieplan aanpassen|Energieplan aanpassen]]
 
