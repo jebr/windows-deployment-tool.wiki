@@ -16,10 +16,9 @@ Alle velden zijn verplicht om in te vullen. Wanneer **Ja** wordt ingevuld in het
 
 Vul in het veld beschrijving een duidelijke omschrijving in van het account. 
 
-Kolommen die gebruikt moeten worden in de CSV voor het toevoegen van de lokale Windows gebruikers zijn:<br>
-gebruikersnaam,wachtwoord,volledige naam,beschrijving,ja/nee
+Kolommen die gebruikt moeten worden in de CSV voor het toevoegen van de lokale Windows gebruikers zijn: gebruikersnaam,wachtwoord,volledige naam,beschrijving,ja/nee
 
-Bijvoorbeeld:
+**Bijvoorbeeld:**
 Gebruikersnaam|Wachtwoord|Volledige naam|Beschrijving|Administrator
 ---|---|---|---|---|
 jugio|WJ0oG-@oj8|Gio Jules|Applicatie gebruiker|Nee
