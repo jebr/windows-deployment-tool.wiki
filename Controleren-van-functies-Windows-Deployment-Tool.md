@@ -1,0 +1,1 @@
+Controleren van uitgevoerde functies van de Windows Deployment Tool
