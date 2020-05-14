@@ -9,7 +9,7 @@ Welkom op de Windows Deployment Tool Wiki! Hier vindt je alle details over de mo
 
 ## Modules
 * [[Lokale Windows gebruikers toevoegen|Lokale Windows gebruikers toevoegen]]
-* [[Systeeminformatie opvragen|Systeeminformatie opvragen]]
+* [[Systeeminformatie|Systeeminformatie]]
 * [[Lokale gebruikers opvragen|Lokale gebruikers opvragen]]
 * [[Controleren van functies Windows Deployment Tool|Controleren van functies Windows Deployment Tool]]
 * [[Maken van een deployment rapportage|Maken van een deployment rapportage]]
