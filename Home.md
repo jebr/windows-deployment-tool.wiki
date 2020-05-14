@@ -20,7 +20,22 @@ De ideale manier van het gebruik van de Windows Deployment Tool is als volgt:
 - Voer een systeem controle ([[systeeminformatie tab|Systeeminformatie]])
 - Exporteer de gegevens
 
-Bedankt voor het gebruik van de Windows Deployment Tool, en blijf op de hoogte van alle nieuwe mogelijkheden in toekomstige updates.
+## Downloaden, installeren en updaten
+De Windows Deployment Tool kan [hier](https://github.com/jebr/windows-deployment-tool/releases) gedownload worden. 
+
+Doorloop de stappen van de installatie en start de Windows Deployment Tool.
+
+Wanneer er een nieuwe versie beschikbaar is zal er een melding worden weergegeven in de applicatie. Ook kan via het **Help** menu in de menubalk gecontroleerd worden op updates door de knop **Controleer op updates** te gebruiken. Deze controles werken alleen als de Pc is verbonden met het internet. Wanneer er geen internetverbinding beschikbaar is zal de nieuwe versie gedownload moeten worden via bovenstaande koppeling.
+
+## Windows Deployment Tool logging
+Bij het uitvoeren van functies en controles worden deze weggeschreven in een logbestand op de Pc. De log is te openen via het **Help** menu in de taakbalk, door de knop **WDT Logging** te gebruiken. 
+
+De log kan bekeken, geleegd, geëxporteerd en verwijderd worden via het venster van WDT logging.
+
+## Licentie 
+De Windows Deployment Tool is uitgegeven onder GNU General Public License welke [hier](https://raw.githubusercontent.com/jebr/windows-deployment-tool/master/LICENSE) is terug te vinden.
+
+Bedankt voor het gebruik van de Windows Deployment Tool, blijf op de hoogte van alle nieuwe mogelijkheden in toekomstige updates.
 Eventuele bugs, verbeteringen en suggesties voor Windows Deployment Tool kun je plaatsen in de [Issue Tracker](https://github.com/jebr/windows-deployment-tool/issues). Bij bugs graag de WDT log toevoegen aan de melding.
 
 ## Laatste info
