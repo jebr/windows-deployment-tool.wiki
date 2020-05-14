@@ -12,12 +12,14 @@ Windows gebruikersnaam moet voldoen aan de volgende voorwaarden:
 * De volgende karakters mogen niet in een gebruikersnaam gebruikt worden
   * **" / \ [ ] : ; | = , + * ? < > @**
 
-Alle velden zijn verplicht om in te vullen. Wanneer **Ja** wordt ingevuld in het veld **Administrator** zal de gebruiker worden toegevoegd aan de groep **Windows Administrators**.
+Alle velden zijn verplicht om in te vullen. Wanneer **Ja** wordt ingevuld in het veld **Administrator** zal de gebruiker worden toegevoegd aan de groep **Windows Administrators**. Wanneer er **Nee** wordt ingevuld in het veld **Administrator** zal de gebruiker aan de **Windows Users** groep worden toegevoegd.
 
 Vul in het veld beschrijving een duidelijke omschrijving in van het account. 
 
-Kolommen die gebruikt moeten worden in de CSV voor het toevoegen van de lokale Windows gebruikers zijn:
+Kolommen die gebruikt moeten worden in de CSV voor het toevoegen van de lokale Windows gebruikers zijn:<br>
+gebruikersnaam,wachtwoord,volledige naam,beschrijving,ja/nee
 
+Bijvoorbeeld:
 Gebruikersnaam|Wachtwoord|Volledige naam|Beschrijving|Administrator
 ---|---|---|---|---|
 jugio|WJ0oG-@oj8|Gio Jules|Applicatie gebruiker|Nee
