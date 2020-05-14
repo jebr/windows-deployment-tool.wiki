@@ -1,1 +1,0 @@
-Opvragen van systeeminformatie
