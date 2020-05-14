@@ -22,11 +22,11 @@ Gebruikersnaam|Wachtwoord|Volledige naam|Beschrijving|Administrator
 ---|---|---|---|---|
 jugio|WJ0oG-@oj8|Gio Jules|Applicatie gebruiker|Nee
 
-Met de knop **Import CSV** kan een CSV bestand geïmporteerd worden wat voldoet aan de bovenstaande beschrijving.
+**Import CSV** - Importeer gebruikers middels een CSV bestand wat voldoet aan de bovenstaande beschrijving.
 
-Met de Knop **Leeg tabel** wordt alle data uit de tabel verwijderd. Huidige Windows gebruikers zullen niet verwijderd worden.
+**Leeg tabel** - Alle data wordt uit de tabel verwijderd. Huidige Windows gebruikers zullen niet verwijderd worden.
 
-Met de knop **Gebruikers toevoegen** zullen de gebruikers die in de tabel staan toegevoegd worden aan Windows. Na het toevoegen zal de tabel automatisch leeggemaakt worden. 
+**Gebruikers toevoegen** - gebruikers die in de tabel staan worden toegevoegd aan Windows. Na het toevoegen zal de tabel automatisch leeggemaakt worden. 
 
 ![Screenshot Toevoegen gebruikers](https://github.com/jebr/windows-deployment-tool/blob/master/docs/wiki-docs/WDT-screenshot-add-users.png)
 ___
