@@ -22,3 +22,5 @@ Bij het uitvoeren van de **Systeem controle** zullen alle Windows gebruikers wor
 
 ## Aanvullende gegevens (Deployment rapportage)
 Voor het aanmaken van de rapportage kan de knop **Export systeemconfiguratie** worden gebruikt. Deze knop is alleen te gebruiken wanneer er een systeem controle heeft plaatsgevonden. Voor het maken van de rapportage zijn de velden **Project**, **Medewerker** en **Datum** verplicht. De datum is automatisch ingesteld op de datum van vandaag, dit kan aangepast worden door de kalender te openen.
+
+![Screenshot Toevoegen gebruikers](https://github.com/jebr/windows-deployment-tool/blob/master/docs/wiki-docs/WDT-screenshot-system-information.png)
