@@ -28,7 +28,7 @@ Doorloop de stappen van de installatie en start de Windows Deployment Tool.
 Wanneer er een nieuwe versie beschikbaar is zal er een melding worden weergegeven in de applicatie. Ook kan via het **Help** menu in de menubalk gecontroleerd worden op updates door de knop **Controleer op updates** te gebruiken. Deze controles werken alleen als de Pc is verbonden met het internet. Wanneer er geen internetverbinding beschikbaar is zal de nieuwe versie gedownload moeten worden via bovenstaande koppeling.
 
 ## Logging
-Bij het uitvoeren van functies en controles worden deze weggeschreven in een logbestand op de Pc. De log is te openen via het **Help** menu in de taakbalk, door de knop **WDT Logging** te gebruiken. 
+Bij het uitvoeren van functies en controles worden de uitkomsten en mogelijke errors weggeschreven in een logbestand op de Pc. De log is te openen via het **Help** menu in de menubalk, klik vervolgens op **WDT Logging**. 
 
 De log kan bekeken, geleegd, geëxporteerd en verwijderd worden via het venster van WDT logging.
 
