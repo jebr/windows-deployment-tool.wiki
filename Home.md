@@ -11,6 +11,15 @@ Welkom op de Windows Deployment Tool Wiki! Hier vindt je alle details over de mo
 * [[Lokale Windows gebruikers toevoegen|Lokale Windows gebruikers toevoegen]]
 * [[Systeeminformatie|Systeeminformatie]]
 
+## Workflow
+De ideale manier van het gebruik van de Windows Deployment Tool is als volgt:
+- Doorloop alle **Hoofdfuncties**
+- Voeg [[Windows gebruikers toe|Lokale Windows gebruikers toevoegen]]
+- Installeer updates ([[systeeminformatie tab|Systeeminformatie]])
+- Herstart de Pc
+- Voer een systeem controle ([[systeeminformatie tab|Systeeminformatie]])
+- Exporteer de gegevens
+
 Bedankt voor het gebruik van de Windows Deployment Tool, en blijf op de hoogte van alle nieuwe mogelijkheden in toekomstige updates.
 Eventuele bugs, verbeteringen en suggesties voor Windows Deployment Tool kun je plaatsen in de [Issue Tracker](https://github.com/jebr/windows-deployment-tool/issues). Bij bugs graag de WDT log toevoegen aan de melding.
 
