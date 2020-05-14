@@ -1,9 +1,9 @@
 De Windows Firewall functionaliteit biedt de mogelijkheid om uitzonderingen te maken in de firewall. Standaard worden de uitzonderingen toegepast op alle profielen (Domein, Privé, Openbaar). 
 
-### ICMP
+## ICMP
 Deze functie zorgt ervoor dat er een uitzondering in de firewall wordt gemaakt zodat het mogelijk is om de Pc te benaderen via het ICMP protocol. [Uitleg over ICMP _(Wikipedia)_](https://nl.wikipedia.org/wiki/Internet_Control_Message_Protocol)
 
-### Discovery
+## Discovery
 Deze functie zorgt ervoor dat er een uitzondering in de firewall wordt gemaakt zodat de Pc gevonden kan worden in het netwerk. Bij elke nieuwe netwerkverbinding zal Windows vragen of de Pc zichtbaar moet zijn in het netwerk. Wanneer er op **nee** wordt geklikt zal de Pc niet zichtbaar zijn en is het vaak niet mogelijk om een verbinding, met een applicatie op de Pc op te bouwen. Het kan dus zijn dat deze functie op een later moment nog een keer uitgevoerd moet worden.
 
 ___ 
