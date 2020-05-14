@@ -9,9 +9,6 @@
 
 ### Modules
 * [[Lokale Windows gebruikers toevoegen|Lokale Windows gebruikers toevoegen]]
-* [[Systeeminformatie opvragen|Systeeminformatie opvragen]]
-* [[Lokale gebruikers opvragen|Lokale gebruikers opvragen]]
-* [[Controleren van functies Windows Deployment Tool|Controleren van functies Windows Deployment Tool]]
-* [[Maken van een deployment rapportage|Maken van een deployment rapportage]]
+* [[Systeeminformatie|Systeeminformatie]]
 
 ### ▶️ [Download](https://github.com/jebr/windows-deployment-tool/releases) ◀️ 
