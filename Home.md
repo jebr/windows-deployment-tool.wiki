@@ -10,6 +10,7 @@ Welkom op de Windows Deployment Tool Wiki! Hier vindt je alle details over de mo
 ## Modules
 * [[Lokale Windows gebruikers toevoegen|Lokale Windows gebruikers toevoegen]]
 * [[Systeeminformatie|Systeeminformatie]]
+* [[Administrator Account|Administrator Account]]
 
 ## Workflow
 De ideale manier van het gebruik van de Windows Deployment Tool is als volgt:
