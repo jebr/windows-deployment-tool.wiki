@@ -19,7 +19,8 @@ De ideale manier van het gebruik van de Windows Deployment Tool is als volgt:
 - Installeer updates ([[systeeminformatie tab|Systeeminformatie en Rapportage]])
 - Herstart de Pc
 - Voer een systeemcontrole uit ([[systeeminformatie tab|Systeeminformatie en Rapportage]])
-- Maak de rapportage en sla deze op
+- Maak de rapportage
+- De rapportage moet opgeslagen worden in de projecten folder
 
 ## Downloaden, installeren en updaten
 De Windows Deployment Tool kan [hier](https://github.com/jebr/windows-deployment-tool/releases) gedownload worden. 
