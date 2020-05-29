@@ -11,6 +11,8 @@ Windows gebruikersnaam moet voldoen aan de volgende voorwaarden:
 * De gebruikersnaam mag niet alleen uit punten bestaan
 * De volgende karakters mogen niet in een gebruikersnaam gebruikt worden
   * **" / \ [ ] : ; | = , + * ? < > @**
+* De gebruikersnaam mag niet beginnen met een spatie
+* De gebruikersnaam mag niet eindigen met een spatie
 
 Alle velden zijn verplicht om in te vullen. Wanneer **Ja** wordt ingevuld in het veld **Administrator** zal de gebruiker worden toegevoegd aan de groep **Windows Administrators**. Wanneer er **Nee** wordt ingevuld in het veld **Administrator** zal de gebruiker aan de **Windows Users** groep worden toegevoegd.
 
