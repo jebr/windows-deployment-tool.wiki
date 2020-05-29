@@ -9,7 +9,7 @@ Welkom op de Windows Deployment Tool Wiki! Hier vindt je alle details over de mo
 
 ## Modules
 * [[Lokale Windows gebruikers toevoegen|Lokale Windows gebruikers toevoegen]]
-* [[Systeeminformatie|Systeeminformatie]]
+* [[Systeeminformatie en Rapportage|Systeeminformatie en Rapportage]]
 * [[Administrator Account|Administrator Account]]
 
 ## Workflow
