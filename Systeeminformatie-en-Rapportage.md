@@ -1,7 +1,7 @@
 Onder de tab Systeeminformatie zijn de volgende modules te vinden. De data van onderstaande onderdelen kan opgevraagd worden door de knop **Systeem controle** te gebruiken. Alle data die opgevraagd wordt zal ook gebruikt worden voor het maken van de deployment rapportage.
 
 ## Systeeminformatie
-Bij het uitvoeren van de **Systeem controle** zal de volgend informatie opgevraagd worden van de Pc:
+Bij het uitvoeren van de **Systeemcontrole** zal de volgend informatie opgevraagd worden van de Pc:
 * Windows versie
 * Domein / Werkgroep
 * Computernaam
