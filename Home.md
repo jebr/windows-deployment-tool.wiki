@@ -16,9 +16,9 @@ Welkom op de Windows Deployment Tool Wiki! Hier vindt je alle details over de mo
 De ideale manier van het gebruik van de Windows Deployment Tool is als volgt:
 - Doorloop alle **Hoofdfuncties**
 - Voeg [[Windows gebruikers toe|Lokale Windows gebruikers toevoegen]]
-- Installeer updates ([[systeeminformatie tab|Systeeminformatie]])
+- Installeer updates ([[systeeminformatie tab|Systeeminformatie en Rapportage]])
 - Herstart de Pc
-- Voer een systeem controle uit ([[systeeminformatie tab|Systeeminformatie]])
+- Voer een systeem controle uit ([[systeeminformatie tab|Systeeminformatie en Rapportage]])
 - Exporteer de gegevens
 
 ## Downloaden, installeren en updaten
