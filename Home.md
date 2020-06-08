@@ -1,1 +1,1 @@
-De complete documentatie van de Windows Deployment Tool is terug te vinden op Read the Docs.
+De complete documentatie van de Windows Deployment Tool is [hier](https://windows-deployment-tool.readthedocs.io/nl/latest/) terug te vinden.
